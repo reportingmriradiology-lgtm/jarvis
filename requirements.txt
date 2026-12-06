@@ -1,0 +1,4 @@
+# Termux par sirf ye kaafi hai (koi pip install zaroori nahi).
+# Desktop par test karna ho to:
+SpeechRecognition
+pyttsx3
